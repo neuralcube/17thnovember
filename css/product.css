@@ -1,0 +1,53 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #bac19d;
+  font-family: Helvetica, sans-serif;
+}
+
+.product_img {
+  background-image: url("/img/perfume-bottle.jpg");
+  background-position: center;
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+  padding: 20px;
+}
+
+.product_card {
+  max-width: 600px;
+  margin-inline: auto;
+  display: flex;
+}
+
+.product_card > div {
+  flex: 1;
+}
+
+.product_info {
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+
+  background-color: #fff;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.original_price {
+  text-decoration: line-through;
+  text-decoration-thickness: 2px;
+  text-decoration-color: red;
+}
